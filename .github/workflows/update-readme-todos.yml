@@ -23,7 +23,7 @@ jobs:
           token: ${{ inputs.token || github.token }}
 
       - name: Fetch main branch
-        run: git fetch origin main --depth=200
+        run: git fetch origin main:main --depth=200
 
       - name: Update README TODO section
         run: |
